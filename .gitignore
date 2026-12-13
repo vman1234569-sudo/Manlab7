@@ -1,0 +1,21 @@
+dist/
+node_modules/
+*.log
+*.zip
+*.tar
+.env*
+.dev.vars*
+private/
+__pycache__/
+
+# Working copies for the site owner stay outside published source
+lessons/
+
+# Local credentials and development state
+.wrangler/
+*.key
+*.pem
+*.sqlite
+*.sqlite3
+*.db
+accounts.json

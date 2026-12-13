@@ -1,0 +1,6 @@
+{
+ "name": "manlab7",
+ "type": "module",
+ "private": true,
+ "scripts": {"build":"node scripts/build.mjs","test":"node --disable-warning=ExperimentalWarning scripts/test.mjs"}
+}
